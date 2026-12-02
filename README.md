@@ -170,14 +170,14 @@ It owes a great deal to everyone who has contributed since the first release:
 <a href="https://github.com/Datalux/Osintgram/graphs/contributors">
   <img src="https://contributors-img.web.app/image?repo=Datalux/Osintgram" alt="Osintgram contributors">
 </a>
-
+@asensiomariaarroyo 
 Instagram data comes from [HikerAPI](https://hikerapi.com) or
 [instagrapi](https://github.com/subzeroid/instagrapi). Geocoding by
 [Nominatim](https://nominatim.org) / [OpenStreetMap](https://www.openstreetmap.org/copyright).
 Maps by [Leaflet](https://leafletjs.com). Local models via
 [Ollama](https://ollama.com).
-
+@asensiomariaarroyo 
 Released under the [GPL-3.0](LICENSE) licence.
-
+@asensiomariaarroyo 
 Instagram is a trademark of Meta Platforms, Inc. This project is not affiliated
 with, endorsed by, or approved by Meta.
